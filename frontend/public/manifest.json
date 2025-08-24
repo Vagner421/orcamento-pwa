@@ -1,0 +1,9 @@
+{
+  "name": "Signal PWA",
+  "short_name": "Signals",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#000000",
+  "description": "Sinais de trading",
+  "icons": []
+}
